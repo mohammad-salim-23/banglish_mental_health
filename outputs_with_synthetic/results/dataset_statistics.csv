@@ -1,0 +1,9 @@
+step,count
+Rows with text: real,3594
+Rows with text: synthetic,0
+Vocab before normalization,9558
+Vocab after normalization,9250
+Removed: Undefined / no label,24
+"Real: labelled, >= 2 tokens",3570
+Real: after exact-duplicate removal,3493
+Real: after near-duplicate removal (cos>=0.90),3466

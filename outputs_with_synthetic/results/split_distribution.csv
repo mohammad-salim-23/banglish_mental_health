@@ -1,0 +1,7 @@
+label,train,val,test,total
+Normal,431,92,93,616
+Anxious,477,102,102,681
+Stressed,507,109,109,725
+Depressed,678,145,145,968
+Suicidal,333,72,71,476
+Total,2426,520,520,3466
